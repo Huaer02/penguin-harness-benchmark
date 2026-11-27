@@ -1,7 +1,7 @@
 # KernelBench Level 2 Problem 2 (`conv_transpose_fusion`): `level2-002-convtranspose2d-biasadd-clamp-scaling-clamp-divide`
 
 - Benchmark: `penguinharness-benchmark-kernelbench-level2-rep` — KernelBench Level 2 (`level2-rep`, converted to Harbor GPU tasks)
-- Task: `level2-002-convtranspose2d-biasadd-clamp-scaling-clamp-divide` in https://github.com/Huaer02/penguin-harness-benchmark/tree/1ef88b4c3f347cad8d743a665110193f2799b5d2/penguinharness-benchmark-kernelbench-level2-rep/tasks/level2-002-convtranspose2d-biasadd-clamp-scaling-clamp-divide
+- Task: `level2-002-convtranspose2d-biasadd-clamp-scaling-clamp-divide` in https://github.com/Huaer02/kernelbench-harbor/tree/1ef88b4c3f347cad8d743a665110193f2799b5d2/penguinharness-benchmark-kernelbench-level2-rep/tasks/level2-002-convtranspose2d-biasadd-clamp-scaling-clamp-divide
 - Upstream: https://github.com/ScalingIntelligence/KernelBench (MIT; the case data keeps the terms of the benchmark it comes from)
 - Target Hardware: 1 × NVIDIA Data Center GPU (A100 `sm_80` / H100 `sm_90`) · Agent network: public · Verifier: same container, after the agent
 
@@ -11,7 +11,7 @@ Optimize the reference PyTorch operator in `/workspace/model.py` (`class Model(n
 
 Set `ADAPTER_DIR` to the absolute path of the [shared PenguinHarness adapter](https://github.com/Prism-Shadow/penguin-harness-benchmark/tree/main/agents) used for this evaluation.
 
-This case does not run in a Workspace. It is a GPU Harbor task: the evaluator runs it in Docker with NVIDIA Container Toolkit, Harbor 0.23.0, and the shared PenguinHarness adapter. Follow the [shared run instructions](https://github.com/Prism-Shadow/penguin-harness-benchmark/blob/main/README.md#running-a-task-for-agents) and https://github.com/Huaer02/penguin-harness-benchmark/blob/1ef88b4c3f347cad8d743a665110193f2799b5d2/README.md#running-a-task-for-agents from the root of the task data checkout at commit `1ef88b4c3f347cad8d743a665110193f2799b5d2`:
+This case does not run in a Workspace. It is a GPU Harbor task: the evaluator runs it in Docker with NVIDIA Container Toolkit, Harbor 0.23.0, and the shared PenguinHarness adapter. Follow the [shared run instructions](https://github.com/Prism-Shadow/penguin-harness-benchmark/blob/main/README.md#running-a-task-for-agents) and https://github.com/Huaer02/kernelbench-harbor/blob/1ef88b4c3f347cad8d743a665110193f2799b5d2/README.md#running-a-task-for-agents from the root of the task data checkout at commit `1ef88b4c3f347cad8d743a665110193f2799b5d2`:
 
 ```bash
 export PYTHONPATH="$ADAPTER_DIR:$(pwd)/adapters"
