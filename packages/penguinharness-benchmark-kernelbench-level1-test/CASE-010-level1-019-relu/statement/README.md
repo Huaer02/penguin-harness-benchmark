@@ -1,7 +1,7 @@
 # KernelBench Level 1 Problem 19 (`activation_softmax`): `level1-019-relu`
 
 - Benchmark: `penguinharness-benchmark-kernelbench-level1-test` — KernelBench Level 1 (`level1-test`, converted to Harbor GPU tasks)
-- Task: `level1-019-relu` in https://github.com/Huaer02/kernelbench-harbor/tree/1ef88b4c3f347cad8d743a665110193f2799b5d2/penguinharness-benchmark-kernelbench-level1-test/tasks/level1-019-relu
+- Task: `level1-019-relu` in https://github.com/Huaer02/kernelbench-harbor/tree/7b9eab648503591181928aa2694d062bcd3c581b/penguinharness-benchmark-kernelbench-level1-test/tasks/level1-019-relu
 - Upstream: https://github.com/ScalingIntelligence/KernelBench (MIT; the case data keeps the terms of the benchmark it comes from)
 - Target Hardware: 1 × NVIDIA Data Center GPU (A100 `sm_80` / H100 `sm_90`) · Agent network: public · Verifier: same container, after the agent
 
@@ -11,7 +11,7 @@ Optimize the reference PyTorch operator in `/workspace/model.py` (`class Model(n
 
 Set `ADAPTER_DIR` to the absolute path of the [shared PenguinHarness adapter](https://github.com/Prism-Shadow/penguin-harness-benchmark/tree/main/agents) used for this evaluation.
 
-This case does not run in a Workspace. It is a GPU Harbor task: the evaluator runs it in Docker with NVIDIA Container Toolkit, Harbor 0.23.0, and the shared PenguinHarness adapter. Follow the [shared run instructions](https://github.com/Prism-Shadow/penguin-harness-benchmark/blob/main/README.md#running-a-task-for-agents) and https://github.com/Huaer02/kernelbench-harbor/blob/1ef88b4c3f347cad8d743a665110193f2799b5d2/README.md#running-a-task-for-agents from the root of the task data checkout at commit `1ef88b4c3f347cad8d743a665110193f2799b5d2`:
+This case does not run in a Workspace. It is a GPU Harbor task: the evaluator runs it in Docker with NVIDIA Container Toolkit, Harbor 0.23.0, and the shared PenguinHarness adapter. Follow the [shared run instructions](https://github.com/Prism-Shadow/penguin-harness-benchmark/blob/main/README.md#running-a-task-for-agents) and https://github.com/Huaer02/kernelbench-harbor/blob/7b9eab648503591181928aa2694d062bcd3c581b/README.md#running-a-task-for-agents from the root of the task data checkout at commit `7b9eab648503591181928aa2694d062bcd3c581b`:
 
 ```bash
 export PYTHONPATH="$ADAPTER_DIR:$(pwd)/adapters"
