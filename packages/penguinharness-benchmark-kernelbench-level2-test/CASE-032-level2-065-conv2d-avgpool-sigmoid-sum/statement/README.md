@@ -1,7 +1,7 @@
 # KernelBench Level 2 Problem 65 (`conv2d_fusion`): `level2-065-conv2d-avgpool-sigmoid-sum`
 
 - Benchmark: `penguinharness-benchmark-kernelbench-level2-test` — KernelBench Level 2 (`level2-test`, converted to Harbor GPU tasks)
-- Task: `level2-065-conv2d-avgpool-sigmoid-sum` in https://github.com/Huaer02/kernelbench-harbor/tree/a17b4efab976f567bf4535e387c8e47fe05fa0fb/penguinharness-benchmark-kernelbench-level2-test/tasks/level2-065-conv2d-avgpool-sigmoid-sum
+- Task: `level2-065-conv2d-avgpool-sigmoid-sum` in https://github.com/Huaer02/kernelbench-harbor/tree/48917eec447e4cb947f82b47ae7ce70f03abb49d/penguinharness-benchmark-kernelbench-level2-test/tasks/level2-065-conv2d-avgpool-sigmoid-sum
 - Upstream: https://github.com/ScalingIntelligence/KernelBench (MIT; the case data keeps the terms of the benchmark it comes from)
 - Target Hardware: 1 × NVIDIA Data Center GPU (A100 `sm_80` / H100 `sm_90`) · Agent network: public · Verifier: same container, after the agent
 
@@ -11,7 +11,7 @@ Optimize the reference PyTorch operator in `/workspace/model.py` (`class Model(n
 
 Set `ADAPTER_DIR` to the absolute path of the [shared PenguinHarness adapter](https://github.com/Prism-Shadow/penguin-harness-benchmark/tree/main/agents) used for this evaluation.
 
-This case does not run in a Workspace. It is a GPU Harbor task: the evaluator runs it in Docker with NVIDIA Container Toolkit, Harbor 0.23.0, and the shared PenguinHarness adapter. Follow the [shared run instructions](https://github.com/Prism-Shadow/penguin-harness-benchmark/blob/main/README.md#running-a-task-for-agents) and https://github.com/Huaer02/kernelbench-harbor/blob/a17b4efab976f567bf4535e387c8e47fe05fa0fb/README.md#running-a-task-for-agents from the root of the task data checkout at commit `a17b4efab976f567bf4535e387c8e47fe05fa0fb`:
+This case does not run in a Workspace. It is a GPU Harbor task: the evaluator runs it in Docker with NVIDIA Container Toolkit, Harbor 0.23.0, and the shared PenguinHarness adapter. Follow the [shared run instructions](https://github.com/Prism-Shadow/penguin-harness-benchmark/blob/main/README.md#running-a-task-for-agents) and https://github.com/Huaer02/kernelbench-harbor/blob/48917eec447e4cb947f82b47ae7ce70f03abb49d/README.md#running-a-task-for-agents from the root of the task data checkout at commit `48917eec447e4cb947f82b47ae7ce70f03abb49d`:
 
 ```bash
 export PYTHONPATH="$ADAPTER_DIR:$(pwd)/adapters"
