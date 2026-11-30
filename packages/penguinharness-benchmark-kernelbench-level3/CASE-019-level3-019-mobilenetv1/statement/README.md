@@ -1,7 +1,7 @@
 # KernelBench Level 3 Problem 19 (`cnn`): `level3-019-mobilenetv1`
 
 - Benchmark: `penguinharness-benchmark-kernelbench-level3` — KernelBench Level 3 (`level3`, converted to Harbor GPU tasks)
-- Task: `level3-019-mobilenetv1` in https://github.com/Huaer02/kernelbench/tree/1e2f5d5dbec5b2724b1c5c938becd389a637b26f/penguinharness-benchmark-kernelbench-level3/tasks/level3-019-mobilenetv1
+- Task: `level3-019-mobilenetv1` in https://github.com/Huaer02/kernelbench/tree/5c5affaf02c4816595174da3212bd18507247ad1/penguinharness-benchmark-kernelbench-level3/tasks/level3-019-mobilenetv1
 - Upstream: https://github.com/ScalingIntelligence/KernelBench (MIT; the case data keeps the terms of the benchmark it comes from)
 - Target Hardware: 1 × NVIDIA Data Center GPU (A100 `sm_80` / H100 `sm_90`) · Agent network: public · Verifier: same container, after the agent
 
@@ -11,10 +11,10 @@ Optimize the reference PyTorch operator in `/workspace/model.py` (`class Model(n
 
 Set `ADAPTER_DIR` to the absolute path of the [shared PenguinHarness adapter](https://github.com/Prism-Shadow/penguin-harness-benchmark/tree/main/agents) used for this evaluation.
 
-This case does not run in a Workspace. It is a GPU Harbor task: the evaluator runs it in Docker with NVIDIA Container Toolkit, Harbor 0.23.0, and the shared PenguinHarness adapter. Follow the [shared run instructions](https://github.com/Prism-Shadow/penguin-harness-benchmark/blob/main/README.md#running-a-task-for-agents) and https://github.com/Huaer02/kernelbench/blob/1e2f5d5dbec5b2724b1c5c938becd389a637b26f/README.md#running-a-task-for-agents from the root of the task data checkout at commit `1e2f5d5dbec5b2724b1c5c938becd389a637b26f`:
+This case does not run in a Workspace. It is a GPU Harbor task: the evaluator runs it in Docker with NVIDIA Container Toolkit, Harbor 0.23.0, and the shared PenguinHarness adapter. Follow the [shared run instructions](https://github.com/Prism-Shadow/penguin-harness-benchmark/blob/main/README.md#running-a-task-for-agents) and https://github.com/Huaer02/kernelbench/blob/5c5affaf02c4816595174da3212bd18507247ad1/README.md#running-a-task-for-agents from the root of the task data checkout at commit `5c5affaf02c4816595174da3212bd18507247ad1`:
 
 ```bash
-export PYTHONPATH="$(pwd)/adapters:$ADAPTER_DIR"
+export PYTHONPATH="$ADAPTER_DIR:$(pwd)/adapters"
 uvx --from harbor==0.23.0 harbor run -p penguinharness-benchmark-kernelbench-level3/tasks -i level3-019-mobilenetv1 \
   -a penguin_agent:PenguinAgent -m <provider>/<model_id> \
   --ak thinking=<level> --ak penguin_version=<penguin version> \
