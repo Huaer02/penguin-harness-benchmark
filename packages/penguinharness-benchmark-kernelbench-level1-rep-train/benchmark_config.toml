@@ -6,7 +6,7 @@ description_zh = "基于 ScalingIntelligence/KernelBench 适配的 GPU 算子生
 version = "0.2.0"
 last_update = "2026-11-30T16:26:24Z"
 status = "published"
-data_url = "https://github.com/Huaer02/kernelbench"
+data_url = "https://github.com/Prism-Shadow/kernelbench"
 references = [
   "https://arxiv.org/abs/2502.10517",
   "https://github.com/ScalingIntelligence/KernelBench"
